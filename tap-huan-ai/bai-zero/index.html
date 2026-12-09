@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Giáo trình Bài ZERO · Làm việc nhóm cùng Claude</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0B1F3A;font-family:"Be Vietnam Pro",system-ui,sans-serif;color:#0B1F3A;line-height:1.5;font-size:15px}
+.page{width:210mm;min-height:297mm;margin:18px auto;background:#fff;display:flex;flex-direction:column;box-shadow:0 6px 30px #0006;overflow:hidden}
+.ph{display:flex;justify-content:space-between;align-items:center;padding:12px 18mm}
+.ph img{display:block}.pttc{height:56px}.grp{display:flex;align-items:center;gap:14px}.iatc{height:26px}.alm{height:46px}
+.stripe{height:6px;background:linear-gradient(90deg,#0B1F3A 0 46%,#00C2FF 46% 64%,#00D68F 64% 82%,#FF6B1A 82%)}
+.body{flex:1;padding:8mm 18mm 4mm}
+.kick{color:#FF6B1A;font-weight:800;letter-spacing:.08em;font-size:13px}
+h1{font-size:28px;line-height:1.2;margin:4px 0 6px;font-weight:800}
+h2{font-size:17px;margin:20px 0 8px;color:#0B1F3A;border-left:5px solid #FF6B1A;padding-left:10px}
+p{margin:6px 0}.lead{color:#37507a;font-size:15.5px}
+ul{margin:6px 0;padding-left:20px}li{margin:4px 0}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:14px}
+th{background:#0B1F3A;color:#fff;text-align:left;padding:8px 10px}
+td{padding:8px 10px;border-bottom:1px solid #d9e2ef;vertical-align:top}tr:nth-child(even) td{background:#f4f8fd}
+td:first-child{font-weight:700;white-space:nowrap}
+.box{border-radius:10px;padding:10px 14px;margin:12px 0;font-size:14px}
+.warn{background:#FFF1E8;border:1px solid #FF6B1A}.ok{background:#E8FBF4;border:1px solid #00D68F}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:38px;margin:9px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:#FF6B1A;color:#0B1F3A;font-weight:800;text-align:center;line-height:26px}
+.cmd{background:#0B1F3A;color:#cfe9ff;border-radius:10px;padding:12px 14px;font-size:13.5px;margin:8px 0;font-style:italic}
+.cmd b{color:#00D68F;font-style:normal}
+.loop{display:flex;gap:8px;margin:10px 0}.loop div{flex:1;background:#0B1F3A;color:#fff;border-radius:10px;padding:10px 8px;text-align:center;font-size:13px}
+.loop b{display:block;color:#FF6B1A;font-size:20px}
+.btn{display:inline-block;background:#FF6B1A;color:#0B1F3A;font-weight:800;padding:10px 22px;border-radius:10px;text-decoration:none}
+.pf{display:flex;justify-content:space-between;padding:8px 18mm;font-size:12px;color:#6a7f9e;border-top:1px solid #e3eaf4}
+@media screen and (max-width:800px){.page{width:100%;margin:0 0 14px;min-height:0}.ph,.pf{padding-left:14px;padding-right:14px}.body{padding:14px}.pttc{height:44px}.alm{height:38px}.iatc{height:22px}.loop{flex-direction:column}td:first-child{white-space:normal}}
+@media print{body{background:#fff}.page{margin:0;box-shadow:none;page-break-after:always;height:297mm}@page{size:A4;margin:0}}
+</style></head><body>
+
+<section class="page"><header class="ph"><img class="pttc" src="../pttc.png" alt="PTTC"><div class="grp"><img class="iatc" src="../iatc.png" alt="IATC"><img class="alm" src="../alm.png" alt="Học viện AI Lab Mastery"></div></header><div class="stripe"></div>
+<div class="body">
+<div class="kick">BÀI ZERO · 1/3</div>
+<h1>Làm việc nhóm cùng Claude</h1>
+<p class="lead">Bài Zero dựng nền móng: bạn lập một <b>tổ trợ lý AI</b> do Claude Pro làm tổ trưởng, để Bài 1, 2, 3 chạy trơn tru.</p>
+
+<h2>1. Tổ trợ lý AI gồm ai?</h2>
+<table><tr><th>Thành viên</th><th>Vai trò</th><th>Việc nên giao</th></tr>
+<tr><td>Claude Pro</td><td>Tổ trưởng</td><td>Nhận việc, chia việc, kiểm tra, tổng hợp kết quả cho bạn duyệt</td></tr>
+<tr><td>Gemini (free, kèm Gmail)</td><td>Trợ lý</td><td>Vẽ ảnh, tìm thông tin, tạo ảnh bìa</td></tr>
+<tr><td>ChatGPT (free)</td><td>Trợ lý</td><td>Soạn thảo, đưa phương án thứ hai để so sánh</td></tr></table>
+
+<h2>2. Vì sao Claude Pro làm tổ trưởng?</h2>
+<ul>
+<li>Claude điều khiển được trình duyệt Chrome qua tiện ích <b>Claude in Chrome</b>, nên mở và ra lệnh được cho ChatGPT, Gemini thay bạn.</li>
+<li>Đọc được Gmail và tài liệu khi bạn cho phép, hiểu bối cảnh công việc của bạn.</li>
+<li>Gom kết quả của cả tổ về một chỗ; bạn chỉ cần duyệt và quyết định.</li>
+</ul>
+<p>Bạn giao việc cho tổ trưởng, không giao toàn bộ cho một AI riêng lẻ.</p>
+
+<h2>3. Chuẩn bị trước khi bắt đầu</h2>
+<ul>
+<li>Laptop có Chrome, đã cài tiện ích Claude in Chrome.</li>
+<li>Tài khoản Claude Pro, Gemini (Gmail), ChatGPT free đều đăng nhập sẵn.</li>
+<li>Đã cấp quyền theo Form đăng ký: Gemini, ChatGPT, Claude đọc Gmail; Claude điều khiển ChatGPT và Gemini.</li>
+</ul>
+<div class="box warn"><b>Nguyên tắc an toàn:</b> bạn tự đăng nhập, không đưa mật khẩu cho AI. Việc nội bộ không gửi ra ngoài. AI soạn email thì bạn duyệt rồi mới gửi.</div>
+</div><footer class="pf"><span>Chương trình tập huấn AI nội bộ 2027 · PTTC × ALM · IATC</span><b>Trang 1/3</b></footer></section>
+
+<section class="page"><header class="ph"><img class="pttc" src="../pttc.png" alt="PTTC"><div class="grp"><img class="iatc" src="../iatc.png" alt="IATC"><img class="alm" src="../alm.png" alt="Học viện AI Lab Mastery"></div></header><div class="stripe"></div>
+<div class="body">
+<div class="kick">BÀI ZERO · 2/3</div>
+<h1>Skill AI và Vibe Code AI</h1>
+<p class="lead">Hai cách giúp tổ trợ lý làm đúng việc, nhanh hơn và dùng lại được.</p>
+
+<h2>1. Skill AI</h2>
+<p><b>Là gì:</b> gói hướng dẫn viết sẵn gồm quy trình, mẫu và tiêu chuẩn, giúp AI làm đúng một loại việc theo cách của tổ chức, lần nào cũng như nhau.</p>
+<ul>
+<li><b>Ví dụ:</b> Skill chấm bài, Skill phiếu điểm, Skill viết báo cáo.</li>
+<li><b>Lợi ích:</b> nhanh, đồng đều, dùng lại được, không phải dặn lại từ đầu.</li>
+<li><b>Cách dùng:</b> gọi tên Skill, đưa dữ liệu vào, AI làm theo Skill.</li>
+</ul>
+
+<h2>2. Vibe Code AI</h2>
+<p><b>Là gì:</b> bạn mô tả bằng lời điều mình muốn, AI viết mã tạo ra sản phẩm (trang web, công cụ, bảng tính). Bạn thử, nhận xét, rồi nhờ AI chỉnh đến khi dùng được.</p>
+<div class="loop"><div><b>1</b>Mô tả điều bạn muốn</div><div><b>2</b>AI tạo sản phẩm</div><div><b>3</b>Bạn thử dùng</div><div><b>4</b>Nhận xét, AI chỉnh</div></div>
+<ul>
+<li><b>Mẹo mô tả:</b> nói ai dùng, dùng để làm gì, trông như thế nào.</li>
+<li><b>Mẹo chỉnh:</b> sửa từng chút một, mỗi lần một yêu cầu rõ ràng.</li>
+</ul>
+
+<h2>3. Phân biệt nhanh</h2>
+<table><tr><th></th><th>Skill AI</th><th>Vibe Code AI</th></tr>
+<tr><td>Mục đích</td><td>Làm đúng một việc lặp lại</td><td>Tạo ra sản phẩm mới</td></tr>
+<tr><td>Bạn đưa vào</td><td>Dữ liệu cần xử lý</td><td>Mô tả điều muốn có</td></tr>
+<tr><td>Kết quả</td><td>Báo cáo, phiếu điểm, văn bản đúng chuẩn</td><td>Trang web, công cụ chạy được</td></tr></table>
+<div class="box ok"><b>Ghi nhớ:</b> Skill giúp AI làm <i>đúng cách</i>; Vibe Code giúp bạn tạo ra <i>thứ chưa có</i>. Tổ trưởng Claude dùng cả hai.</div>
+</div><footer class="pf"><span>Chương trình tập huấn AI nội bộ 2027 · PTTC × ALM · IATC</span><b>Trang 2/3</b></footer></section>
+
+<section class="page"><header class="ph"><img class="pttc" src="../pttc.png" alt="PTTC"><div class="grp"><img class="iatc" src="../iatc.png" alt="IATC"><img class="alm" src="../alm.png" alt="Học viện AI Lab Mastery"></div></header><div class="stripe"></div>
+<div class="body">
+<div class="kick">BÀI ZERO · 3/3</div>
+<h1>Thực hành: dùng chung Claude và nộp bài</h1>
+<p class="lead">Cài để Claude biết ai đang làm việc và còn bao nhiêu Token, rồi chụp ảnh nộp vào Form.</p>
+
+<ol class="steps">
+<li><b>Mở cài đặt Claude</b> (Settings), vào phần hồ sơ (Profile), tìm ô hướng dẫn riêng cho Claude.</li>
+<li><b>Dán đoạn hướng dẫn sau</b>, thay tên bằng tên của 4 người dùng chung:
+<div class="cmd">Tài khoản này dùng chung cho nhiều người. Người dùng chung gồm: <b>[Tên bạn], [Người 2], [Người 3], [Người 4]</b>. Mỗi khi bắt đầu phiên làm việc mới, hãy hỏi trước: "Em đang làm việc với Thầy Cô Anh Chị nào hôm nay và Token hiện còn bao nhiêu ạ?" rồi mới làm việc.</div></li>
+<li><b>Lưu lại</b>, sau đó <b>mở một phiên làm việc mới</b> (New chat).</li>
+<li>Gõ <i>"Xin chào"</i>. Claude phải hỏi đúng câu ở bước 2.</li>
+<li><b>Chụp ảnh màn hình</b> khung chat có câu hỏi của Claude.</li>
+<li><b>Nộp ảnh</b> ở câu 5 của Form Bài Zero.</li>
+</ol>
+
+<h2>Lưu ý</h2>
+<ul>
+<li>Ít nhất 3 người nữa cùng dùng chung tài khoản; ghi đủ tên trong đoạn hướng dẫn.</li>
+<li>Câu hỏi của Claude phải hiện rõ trong ảnh; giảng viên sẽ xem ảnh để xác nhận.</li>
+<li>Không chụp lộ mật khẩu, mã xác minh hoặc email cá nhân không liên quan.</li>
+</ul>
+
+<h2>Cách tính điểm Bài Zero</h2>
+<table><tr><th>Câu</th><th>Nội dung</th><th>Chấm</th></tr>
+<tr><td>1</td><td>Tên_Họ viết theo cách mã hóa (ví dụ "An Nguyễn")</td><td>Ghi danh</td></tr>
+<tr><td>2, 3, 4</td><td>Trắc nghiệm: tổ trưởng Claude, Skill AI, Vibe Code AI</td><td>20 điểm mỗi câu, tự động</td></tr>
+<tr><td>5</td><td>Ảnh chụp màn hình Claude hỏi đúng câu</td><td>Giảng viên xác nhận</td></tr></table>
+<p style="text-align:center;margin-top:16px"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfJgl8D416JAuRB8wf2FPl0WPYdiDBRAvoP3SO1ww_-LXdyUw/viewform">Làm bài Zero trên Google Form</a></p>
+</div><footer class="pf"><span>Chương trình tập huấn AI nội bộ 2027 · PTTC × ALM · IATC</span><b>Trang 3/3</b></footer></section>
+</body></html>
