@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Giáo trình Bài 1, 2, 3 · Thầy Ân</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0B1F3A;font-family:"Be Vietnam Pro",system-ui,sans-serif;color:#0B1F3A;line-height:1.5;font-size:15px}
+.page{width:210mm;min-height:297mm;margin:18px auto;background:#fff;display:flex;flex-direction:column;box-shadow:0 6px 30px #0006;overflow:hidden}
+.ph{display:flex;justify-content:space-between;align-items:center;padding:12px 18mm}
+.ph img{display:block}.pttc{height:56px}.grp{display:flex;align-items:center;gap:14px}.iatc{height:26px}.alm{height:46px}
+.stripe{height:6px;background:linear-gradient(90deg,#0B1F3A 0 46%,#00C2FF 46% 64%,#00D68F 64% 82%,#FF6B1A 82%)}
+.body{flex:1;padding:8mm 18mm 4mm}
+.kick{color:#FF6B1A;font-weight:800;letter-spacing:.08em;font-size:13px}
+h1{font-size:28px;line-height:1.2;margin:4px 0 6px;font-weight:800}
+h2{font-size:17px;margin:20px 0 8px;color:#0B1F3A;border-left:5px solid #FF6B1A;padding-left:10px}
+p{margin:6px 0}.lead{color:#37507a;font-size:15.5px}
+ul{margin:6px 0;padding-left:20px}li{margin:4px 0}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:14px}
+th{background:#0B1F3A;color:#fff;text-align:left;padding:8px 10px}
+td{padding:8px 10px;border-bottom:1px solid #d9e2ef;vertical-align:top}tr:nth-child(even) td{background:#f4f8fd}
+td:first-child{font-weight:700;white-space:nowrap}
+.box{border-radius:10px;padding:10px 14px;margin:12px 0;font-size:14px}
+.warn{background:#FFF1E8;border:1px solid #FF6B1A}.ok{background:#E8FBF4;border:1px solid #00D68F}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:38px;margin:9px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:#FF6B1A;color:#0B1F3A;font-weight:800;text-align:center;line-height:26px}
+.cmd{background:#0B1F3A;color:#cfe9ff;border-radius:10px;padding:12px 14px;font-size:13.5px;margin:8px 0;font-style:italic}
+.cmd b{color:#00D68F;font-style:normal}
+.loop{display:flex;gap:8px;margin:10px 0}.loop div{flex:1;background:#0B1F3A;color:#fff;border-radius:10px;padding:10px 8px;text-align:center;font-size:13px}
+.loop b{display:block;color:#FF6B1A;font-size:20px}
+.btn{display:inline-block;background:#FF6B1A;color:#0B1F3A;font-weight:800;padding:10px 22px;border-radius:10px;text-decoration:none}
+.pf{display:flex;justify-content:space-between;padding:8px 18mm;font-size:12px;color:#6a7f9e;border-top:1px solid #e3eaf4}
+@media screen and (max-width:800px){.page{width:100%;margin:0 0 14px;min-height:0}.ph,.pf{padding-left:14px;padding-right:14px}.body{padding:14px}.pttc{height:44px}.alm{height:38px}.iatc{height:22px}.loop{flex-direction:column}td:first-child{white-space:normal}}
+@media print{body{background:#fff}.page{margin:0;box-shadow:none;page-break-after:always;height:297mm}@page{size:A4;margin:0}}
+</style></head><body>
+
+<section class="page"><header class="ph"><img class="pttc" src="../pttc.png" alt="PTTC"><div class="grp"><img class="iatc" src="../iatc.png" alt="IATC"><img class="alm" src="../alm.png" alt="Học viện AI Lab Mastery"></div></header><div class="stripe"></div>
+<div class="body">
+<div class="kick">BÀI 1 · 1/3 · THẦY ÂN</div>
+<h1>Tổ trợ lý 3 AI, x3 Token</h1>
+<p class="lead">Claude làm tổ trưởng, điều khiển Gemini và ChatGPT làm việc cùng lúc, kết quả về một chỗ để bạn duyệt.</p>
+
+<h2>1. "x3 Token" nghĩa là gì?</h2>
+<p>Việc nặng được chia cho ba AI, mỗi AI dùng Token của riêng mình. Claude chỉ điều phối và tổng hợp nên tiết kiệm Token; bạn làm được nhiều việc hơn trong cùng một buổi.</p>
+<table><tr><th>AI</th><th>Giao việc gì</th></tr>
+<tr><td>Claude (tổ trưởng)</td><td>Nhận yêu cầu, ra lệnh cho AI khác, kiểm tra, tổng hợp</td></tr>
+<tr><td>Gemini</td><td>Vẽ ảnh, tìm thông tin, tạo ảnh bìa</td></tr>
+<tr><td>ChatGPT</td><td>Soạn thảo, đưa phương án thứ hai để so sánh</td></tr></table>
+
+<h2>2. Thực hành: Claude điều khiển Gemini</h2>
+<ol class="steps">
+<li>Mở Chrome có tiện ích <b>Claude in Chrome</b>; bạn tự đăng nhập Gemini bằng Gmail của mình.</li>
+<li>Mở Claude và giao việc cho tổ trưởng bằng câu lệnh mẫu bên dưới.</li>
+<li>Claude mở tab Gemini, gõ lệnh và chờ Gemini làm xong. Bạn theo dõi trên màn hình.</li>
+<li>Duyệt kết quả Claude báo lại; chưa đạt thì nhờ Claude yêu cầu Gemini làm lại.</li>
+</ol>
+<div class="cmd">Hãy mở Gemini trong Chrome, nhờ Gemini <b>[việc cụ thể, ví dụ: vẽ ảnh bìa ngang 4:1 cho bài thuyết trình về AI trong công việc]</b>. Đợi Gemini làm xong rồi báo kết quả cho tôi.</div>
+<div class="box warn"><b>An toàn:</b> không đưa mật khẩu cho AI. Gemini hoặc Claude xin tải file thì bạn duyệt trước khi đồng ý.</div>
+<div class="box ok"><b>Nộp bài (Câu 1, 30 điểm):</b> chụp <b>1 ảnh màn hình</b> thấy rõ cửa sổ Claude đang ra lệnh và Gemini đang làm việc trên trình duyệt.</div>
+</div><footer class="pf"><span>Chương trình tập huấn AI nội bộ 2027 · PTTC × ALM · IATC</span><b>Trang 1/3</b></footer></section>
+
+<section class="page"><header class="ph"><img class="pttc" src="../pttc.png" alt="PTTC"><div class="grp"><img class="iatc" src="../iatc.png" alt="IATC"><img class="alm" src="../alm.png" alt="Học viện AI Lab Mastery"></div></header><div class="stripe"></div>
+<div class="body">
+<div class="kick">BÀI 2 · 2/3 · THẦY ÂN</div>
+<h1>AI chấm bài, xuất phiếu điểm</h1>
+<p class="lead">Mỗi học viên nhận một phiếu điểm cá nhân do Claude chấm và xuất ra file PDF.</p>
+
+<h2>1. AI chấm bài như thế nào?</h2>
+<div class="loop"><div><b>1</b>Lấy kết quả bài Zero</div><div><b>2</b>Chấm theo đáp án</div><div><b>3</b>Tính điểm, xếp loại</div><div><b>4</b>Xuất phiếu PDF</div></div>
+<p>Bạn nên dùng <b>Skill chấm bài</b> (quy trình và mẫu viết sẵn) để mọi phiếu có cùng cách chấm và cùng khuôn mẫu.</p>
+
+<h2>2. Phiếu điểm cá nhân gồm gì?</h2>
+<table><tr><th>Mục</th><th>Nội dung</th></tr>
+<tr><td>Thông tin</td><td>Tên_Họ (viết mã hóa), tên bài: bài Zero</td></tr>
+<tr><td>Điểm từng câu</td><td>Câu 2, 3, 4 (trắc nghiệm) và câu 5 (ảnh) kèm nhận xét ngắn</td></tr>
+<tr><td>Tổng kết</td><td>Tổng điểm, xếp loại Đạt hoặc Chưa đạt</td></tr></table>
+
+<h2>3. Thực hành</h2>
+<ol class="steps">
+<li>Mở Form bài Zero, xem điểm của bạn ở tab câu trả lời, hoặc lấy dữ liệu bài của bạn.</li>
+<li>Đưa dữ liệu cho Claude cùng quy tắc chấm (hoặc Skill chấm bài).</li>
+<li>Ra lệnh: <i>"Chấm bài Zero của tôi và xuất phiếu điểm cá nhân dạng PDF."</i></li>
+<li>Kiểm tra phiếu: tên, điểm từng câu, tổng điểm có khớp không; rồi lưu file PDF.</li>
+</ol>
+<div class="box warn"><b>Lưu ý:</b> AI chấm, người duyệt. Số liệu phải khớp với Form trước khi nộp.</div>
+<div class="box ok"><b>Nộp bài (Câu 2, 30 điểm):</b> gửi <b>1 file PDF</b> phiếu điểm cá nhân của bạn ở bài Zero.</div>
+</div><footer class="pf"><span>Chương trình tập huấn AI nội bộ 2027 · PTTC × ALM · IATC</span><b>Trang 2/3</b></footer></section>
+
+<section class="page"><header class="ph"><img class="pttc" src="../pttc.png" alt="PTTC"><div class="grp"><img class="iatc" src="../iatc.png" alt="IATC"><img class="alm" src="../alm.png" alt="Học viện AI Lab Mastery"></div></header><div class="stripe"></div>
+<div class="body">
+<div class="kick">BÀI 3 · 3/3 · THẦY ÂN</div>
+<h1>Báo cáo tổng kết khóa học</h1>
+<p class="lead">Từ kết quả cả lớp bài Zero, Claude lập bảng tổng hợp kèm điểm chi tiết và nhận xét.</p>
+
+<h2>1. Báo cáo gồm gì?</h2>
+<table><tr><th>Phần</th><th>Nội dung</th></tr>
+<tr><td>Bảng điểm chi tiết</td><td>STT, Tên_Họ (mã hóa), điểm từng câu, tổng, xếp loại</td></tr>
+<tr><td>Thống kê lớp</td><td>Số bài nộp, điểm trung bình, cao nhất, thấp nhất, tỷ lệ Đạt</td></tr>
+<tr><td>Nhận xét</td><td>Vài dòng về điểm mạnh, điểm cần cải thiện của cả lớp</td></tr></table>
+
+<h2>2. Thực hành</h2>
+<ol class="steps">
+<li>Lấy kết quả cả lớp bài Zero (tab câu trả lời của Form, xuất ra bảng tính).</li>
+<li>Đưa bảng cho Claude và giao việc:
+<div class="cmd">Từ bảng kết quả bài Zero của cả lớp, hãy lập báo cáo tổng kết A4: bảng điểm chi tiết từng học viên, thống kê lớp và nhận xét ngắn. Xuất file PDF.</div></li>
+<li>Kiểm tra số liệu: tổng số học viên, điểm trung bình, tỷ lệ Đạt phải đúng với bảng gốc.</li>
+<li>Lưu PDF và nộp.</li>
+</ol>
+<div class="box warn"><b>Bảo mật:</b> chỉ dùng Tên_Họ mã hóa; không đưa email hay số điện thoại vào báo cáo.</div>
+
+<h2>3. Điểm và nộp bài</h2>
+<table><tr><th>Câu trên Form</th><th>Nộp gì</th><th>Điểm</th></tr>
+<tr><td>Bài 1</td><td>1 ảnh Claude điều khiển Gemini</td><td>30</td></tr>
+<tr><td>Bài 2</td><td>1 PDF phiếu điểm cá nhân bài Zero</td><td>30</td></tr>
+<tr><td>Bài 3</td><td>1 PDF bảng tổng hợp cả lớp bài Zero</td><td>40</td></tr>
+<tr><td><b>Tổng</b></td><td></td><td><b>100</b></td></tr></table>
+<p style="text-align:center;margin-top:12px"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdsMbqUz9NE096luIbCHJxfn-wXrIO3kCXR5HBRIWpy61zsrA/viewform">Nộp bài 1, 2, 3 trên Google Form</a></p>
+</div><footer class="pf"><span>Chương trình tập huấn AI nội bộ 2027 · PTTC × ALM · IATC</span><b>Trang 3/3</b></footer></section>
+</body></html>
